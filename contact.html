@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Dhanunjay Aragonda</title><meta name="description" content="Websites, marketing and growth strategy for startups, event teams and businesses.">
+<link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="logo" href="index.html" aria-label="Dhanunjay Aragonda home">DA<span>.</span></a><div><a href="about.html">About</a><a href="portfolio.html">Work</a><a href="services.html">Services</a><a href="experience.html">Experience</a><a href="contact.html" aria-current="page">Contact</a></div></nav></header>
+<main id="main"><section class="wrap">{heading('Contact','Let’s build it together.', 'Tell me what you’re working on and what kind of help you need.')}
+<div class="card card-body contact"><h2>Draft a project inquiry</h2><p>Prepare a message you can copy. This preview does not send inquiries.</p>
+<form id="inquiry" method="post">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Your email<input name="email" type="email" required autocomplete="email"></label>
+<label>What are you looking for?<select name="service"><option>Website development</option><option>Digital marketing</option><option>Event marketing</option><option>AI & automation</option><option>Something else</option></select></label>
+<label>Project details<textarea name="details" required rows="5"></textarea></label>
+<button class="button" type="submit">Prepare message</button>
+</form>
+<div id="draft" hidden><label>Message to copy<textarea id="message" readonly rows="7"></textarea></label></div>
+</div></section>
+<script src="contact.js"></script></main>
+<footer><div class="wrap"><strong>Dhanunjay Aragonda</strong><span>Hyderabad, India · Working internationally</span></div></footer>
+</body></html>
